@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environments
+.env
+.env.*
+venv/
+.venv/
+Notes.txt
+# Logs
+logs/
+*/logs/
+
+# IDE
+.vscode/
+.idea/
+
+# Cache
+*.pytest_cache/
+.mypy_cache/
+
+# Ignore generated help files
+**/help.md

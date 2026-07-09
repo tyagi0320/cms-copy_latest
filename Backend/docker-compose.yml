@@ -1,0 +1,16 @@
+version: "3.9"
+
+services:
+
+  Backend:
+    build: ./Backend
+    container_name: Backend
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./Backend:/app
+
+
+networks:
+  default:
+    driver: bridge

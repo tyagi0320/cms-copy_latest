@@ -1,0 +1,38 @@
+# Web
+fastapi
+uvicorn[standard]
+pydantic-settings
+python-dotenv
+python-multipart
+pydantic[email]
+jinja2
+
+# DB
+sqlalchemy
+psycopg2-binary
+alembic
+
+# Auth
+passlib[bcrypt]
+python-jose[cryptography]
+argon2-cffi
+google-auth
+
+# Cache
+redis
+
+# Azure
+azure-storage-blob
+
+# Time
+tzdata
+
+# RAG (LOCKED + LIGHT)
+numpy==1.26.4
+sentence-transformers==2.6.1
+faiss-cpu==1.7.4
+
+# AI
+groq
+
+httpx
